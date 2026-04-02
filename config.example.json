@@ -1,0 +1,13 @@
+{
+  "calendar": {
+    "excluded_calendars": ["US Holidays", "Birthdays"],
+    "time_format": "12h",
+    "lookahead_days": 1
+  },
+  "obsidian": {
+    "vault_path": "/Users/yourname/YourVault",
+    "daily_notes_folder": "__DailyNotes",
+    "daily_note_format": "YYYY.MM.DD",
+    "calendar_heading": "### Calendar"
+  }
+}
