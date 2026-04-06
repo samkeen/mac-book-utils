@@ -13,19 +13,6 @@ macOS automation scripts for Obsidian-based productivity workflows. Scripts quer
 - **Inline Python 3** handles JSON config parsing and Obsidian note file editing (finding headings, inserting content). No external Python packages are required.
 - **`config.json`** (gitignored) holds all user-specific settings. `config.example.json` is the template. Scripts read config at runtime via Python's `json` module.
 
-## Running
-
-```bash
-# Print today's calendar events as markdown
-./scripts/calendar-to-md.sh
-
-# Include tomorrow's events
-./scripts/calendar-to-md.sh --tomorrow
-
-# Append to today's Obsidian daily note (requires obsidian.vault_path in config.json)
-./scripts/calendar-to-md.sh --append
-```
-
 ## Key Constraints
 
 - macOS only — depends on `osascript` and Calendar.app's JXA interface.
